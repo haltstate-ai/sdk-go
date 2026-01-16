@@ -152,7 +152,7 @@ func NewClient(cfg Config) (*Client, error) {
 	apiKey := firstNonEmpty(cfg.APIKey, os.Getenv("HALTSTATE_API_KEY"))
 	baseURL := firstNonEmpty(cfg.BaseURL, os.Getenv("HALTSTATE_BASE_URL"))
 	if baseURL == "" {
-		baseURL = "https://haltstate.ai"
+		baseURL = "https://haltstate.ai/ops"
 	}
 	timeout := cfg.Timeout
 	if timeout == 0 {
